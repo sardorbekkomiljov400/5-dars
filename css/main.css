@@ -1,0 +1,53 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 300;
+    src: url('../fonts/inter-v20-latin-300.woff2') format('woff2');
+  }
+
+  @font-face {
+    font-display: swap; 
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/inter-v20-latin-regular.woff2') format('woff2'); 
+  }
+  @font-face {
+    font-display: swap;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../fonts/inter-v20-latin-500.woff2') format('woff2'); 
+  }
+  @font-face {
+    font-display: swap; 
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/inter-v20-latin-600.woff2') format('woff2');
+  }
+  body{
+    font-family: 'Inter',sans-serif;
+  }
+ 
+ .containers{
+    width: 1242px;
+    margin: 0 auto;
+    padding: 0 16px;
+
+ }
+
+ /* background-position:  calc(50% - 50px)741px,  calc(50% - 0px)745px, calc(50% - -50px)741px;
+    padding:170px 0; */
+
+/* ================================ */
+ .hero{
+    background-image: url("/images/img15.svg") , url("/images/img13.svg"), url("/images/img16.svg");
+    background-repeat: no-repeat;
+    background-position:  calc(50% - 50px)741px,  calc(50% - 0px)745px, calc(50% - -50px)741px;
+    padding:170px 0;
+
+ }
+
+ 
