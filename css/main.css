@@ -32,7 +32,7 @@
   }
  
  .containers{
-    width: 1242px;
+   max-width: 1242px;
     margin: 0 auto;
     padding: 0 16px;
 
